@@ -4,8 +4,8 @@
   "main": "index.js",
   "scripts": {
     "test": "jest --passWithNoTests",
-    "start": "node dist/server.js",
-    "build:fast": "tsc --noEmitOnError --incremental --skipLibCheck"
+    "start": "node init && node dist/server.js",
+    "build:fast": "node init && tsc --noEmitOnError --incremental --skipLibCheck"
   },
   "keywords": [],
   "author": "",
